@@ -1,9 +1,5 @@
 # Olá, eu sou o Juan! 👋
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[SeuUsuarioDoGithub]&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Status do GitHub" height="180]">&nbsp;<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[SeuUsuarioDoGithub]&layout=compact&theme=tokyonight&langs_count=6" alt="Linguagens mais usadas" height="180">
-</div>
-
 ---
 
 ### 🎓 Sobre Mim
