@@ -3,7 +3,7 @@
 ---
 
 ### 🎓 Sobre Mim
-- **Graduação:** Bacharelado em **Ciência da Computação** na `[Nome da sua Faculdade/Universidade]` (Conclusão: `[Ano de Formação, ex: 2027]`).
+- **Graduação:** Bacharelado em **Ciência da Computação** na `UDF` .
 - **Foco de Carreira:** Desenvolvimento de Software focado em **Sistemas Seguros**, **Cibersegurança** e **DevSecOps**.
 - **Mentalidade:** Defensor do conceito *Security by Design* (Segurança desde a concepção), focado em escrever códigos eficientes, escaláveis e resilientes a vulnerabilidades.
 
